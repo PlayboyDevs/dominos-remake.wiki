@@ -18,22 +18,31 @@
 
 
 
+## System modules
 
 
 
-### Cash register module.
-1. Used by:
+## Cash register module.
+### Used by:
+- Cooks.
+- Deliverers.
+- Managers.
+### Used to:
+1. Place pick up orders.
+2. Make payments when customer comes to take their order 
+    - System is NOT connected to the POS terminal
+    - Employee marks order as paid manually when transaction is completed. (Whether in cash or using debit/credit card)
+3. View details about pick-up orders for the current day such as: 
+    - Order status (whether all items are ready).
+    - Customer details (name, phone number, etc).
+    - Order items details (all items for the given order).
+
+### Order label printing module.
+1.Used by: 
 - Cooks.
 - Deliverers.
 - Managers.
 2. Used for:
-- Place carry out orders (is it possible to place a delivery order?).
-- Order payments when customer comes to take his order (system is connected to the pos terminal, employee marks order as paid manually).
-- See information about carry out orders for the current day (customer details, order details).
-
-
-### Label order printer.
-1. Used for:
 - Used for printing out box labels.
 
 
@@ -43,9 +52,8 @@
 - Deliverers.
 - Managers.
 2. Used for:
-- View a list of all orders information for the current day.
+- View a list of all delivery orders details for the current day.
 - Allow deliverers to view the orders that they made.
-
 
 
 
