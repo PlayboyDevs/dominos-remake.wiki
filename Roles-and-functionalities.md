@@ -24,10 +24,10 @@
 
 ## Cash register module.
 ### Used by:
-- Cooks.
-- Deliverers.
-- Managers.
-### Used to:
+1. Cooks
+2. Deliverers
+3. Managers
+### To:
 1. Place pick up orders.
 2. Make payments when customer comes to take their order 
     - System is NOT connected to the POS terminal
