@@ -22,13 +22,13 @@
 
 
 
-## Cash register module.
+## Pick-up orders (Cash register screen)
 ### Used by:
 1. Cooks
 2. Deliverers
 3. Managers
 ### To:
-1. Place pick up orders.
+1. Place pick-up orders.
 2. Make payments when customer comes to take their order 
     - System is NOT connected to the POS terminal
     - Employee marks order as paid manually when transaction is completed. (Whether in cash or using debit/credit card)
@@ -37,24 +37,34 @@
     - Customer details (name, phone number, etc).
     - Order items details (all items for the given order).
 
-### Order label printing module.
-1.Used by: 
-- Cooks.
-- Deliverers.
-- Managers.
-2. Used for:
-- Used for printing out box labels.
+## Order label printing (Printer device at the cash register)
+### Used by: 
+1. Cooks.
+2. Deliverers.
+3. Managers.
+### To:
+1. Print out paper labels, which are then sticked to the pizza boxes.
+    - If a label is sticked to a wrong box, it could be removed and then put on the correct box. 
 
 
-
-### Delivery orders management module (screen at the back of the restaurant).
-1. Used by:
-- Deliverers.
-- Managers.
-2. Used for:
-- View a list of all delivery orders details for the current day.
-- Allow deliverers to view the orders that they made.
-
+## Delivery orders (screen at the back of the restaurant)
+### Used by:
+1. Deliverers
+2. Managers
+### To:
+1. Manage delivery orders.
+- Display estimated addresses for all of the active orders.
+- View a list of all active orders details(active orders are those which are ready to be delivered and those which are still being prepared).
+- Assign orders to deliverers(the deliverer is making a delivery).
+- Mark deliverers as active or busy(deliverer can be busy with another activity such as folding pizza boxes).
+2.View a list of all delivery orders details for the current day.
+- Status
+- Items
+- Estimated address
+3. Allow deliverers to view the orders that they made.
+- See how much money the owe to the restaurant after the whole work day(They only give the money for the orders at the end of the day).
+- They don't owe money for orders which have been paid online.
+- Deliverers receive an initial amount of money in the beginning of the work day. These money are used for returning change and these money must be returned to the restaurant at the end of the work day.
 
 
 ### Manager check in module.
